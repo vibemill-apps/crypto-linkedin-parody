@@ -306,3 +306,4 @@ def inbox():
     # Fake recruiter messages
     messages = [
         {'from': 'Recruiter Bot 9000', 'subject': 'GM! Amazing opportunity!', 'body': 'Hey! Saw your profile. We\'re looking for a 
+# tweak
